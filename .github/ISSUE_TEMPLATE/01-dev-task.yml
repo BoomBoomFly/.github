@@ -20,12 +20,25 @@ body:
       required: true
 
   - type: dropdown
+    id: duration
+    attributes:
+      label: 预期任务周期
+      description: 结合 AI 辅助节奏估算完成时间
+      options:
+        - 1天（当日速战）
+        - 3天（短冲刺）
+        - 7天（周级交付）
+      default: 1
+    validations:
+      required: true
+
+  - type: dropdown
     id: priority
     attributes:
       label: 优先级
       options:
         - P0 紧急（阻塞实机/比赛/节点）
-        - P1 高（本周期必须完成）
+        - P1 高（本周必须完成）
         - P2 中（正常排期）
         - P3 低（有空再做）
       default: 2
@@ -45,7 +58,7 @@ body:
     id: acceptance
     attributes:
       label: 验收标准（Done Means）
-      description: 明确做到什么程度算完成
+      description: 明确做到什么程度算完成（建议对齐周一/周五组会演示标准）
       placeholder: |
         - [ ] 完成代码实现并提交 PR
         - [ ] SITL 仿真 / 实机验证通过
