@@ -1,0 +1,62 @@
+name: 研发 / 功能任务
+description: 新增功能、算法模块、硬件适配或工程重构任务
+title: "[Task] "
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: 所属方向
+      options:
+        - BoomBoomFly 主仓 (Monorepo)
+        - UAV 无人机 (uav_ws)
+        - UGV 地面机器人 (ugv_ws / BX72 / ACG720)
+        - Swarm 多机协同 (swarm_ws)
+        - Arm 机械臂 (air-arm)
+        - FPGA (高云 BX72 / ACG720)
+        - MCU 固件 (mcu)
+        - Vision & 定位算法
+        - 文档与基建
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 优先级
+      options:
+        - P0 紧急（阻塞实机/比赛/节点）
+        - P1 高（本周期必须完成）
+        - P2 中（正常排期）
+        - P3 低（有空再做）
+      default: 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: 任务目标与背景
+      description: 说明要做什么、解决什么问题，或对应哪个课题/比赛节点
+      placeholder: 例如：在 uav_ws 中接入新的 OpenVINS 外参标定配置，支持实机室内悬停测试
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收标准（Done Means）
+      description: 明确做到什么程度算完成
+      placeholder: |
+        - [ ] 完成代码实现并提交 PR
+        - [ ] SITL 仿真 / 实机验证通过
+        - [ ] 关键用法或参数更新到知识库
+    validations:
+      required: true
+
+  - type: textarea
+    id: refs
+    attributes:
+      label: 关联资料（可选）
+      description: 相关 Issue、PR、论文链接或 BoomBoomFly_knowledgebase 笔记路径
+    validations:
+      required: false

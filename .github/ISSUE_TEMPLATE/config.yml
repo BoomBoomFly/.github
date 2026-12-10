@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: JMU AIR LAB 工程知识库
+    url: https://boomboomfly.github.io/knowledge/
+    about: 排障记录、实验 SOP 与技术文档先查这里
+  - name: 实验室主页
+    url: https://boomboomfly.github.io/
+    about: 实验室简介、研究方向与公开项目入口

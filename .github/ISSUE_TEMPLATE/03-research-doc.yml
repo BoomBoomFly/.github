@@ -1,0 +1,37 @@
+name: 调研 / 实验与知识沉淀
+description: 文献精读、方案选型、实验对比或 SOP 文档编写任务
+title: "[Research] "
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: 所属方向
+      options:
+        - UAV 无人机 (uav_ws)
+        - UGV 地面机器人 (ugv_ws / BX72 / ACG720)
+        - Swarm 多机协同 (swarm_ws)
+        - Arm 机械臂 (air-arm)
+        - FPGA / MCU 硬件
+        - Vision & 定位算法
+        - 实验室公共规范与文档
+    validations:
+      required: true
+
+  - type: textarea
+    id: topic
+    attributes:
+      label: 调研 / 实验主题与核心问题
+      description: 希望回答什么问题，或者要对比哪些算法/硬件方案
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: 预期产出与沉淀位置
+      description: 结项时建议将结论归档至 BoomBoomFly_knowledgebase（如 20_调试 / 30_笔记 / 40_发布）
+      placeholder: |
+        - [ ] 调研/实验结论总结
+        - [ ] 归档至 BoomBoomFly_knowledgebase 对应目录并在此回链
+    validations:
+      required: true

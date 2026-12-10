@@ -1,0 +1,67 @@
+name: 上机 / 仿真调试 Bug
+description: 记录代码报错、仿真异常、实机联调或硬件通信故障
+title: "[Bug] "
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: 所属方向
+      options:
+        - BoomBoomFly 主仓 (Monorepo)
+        - UAV 无人机 (uav_ws)
+        - UGV 地面机器人 (ugv_ws / BX72 / ACG720)
+        - Swarm 多机协同 (swarm_ws)
+        - Arm 机械臂 (air-arm)
+        - FPGA (高云 BX72 / ACG720)
+        - MCU 固件 (mcu)
+        - Vision & 定位算法
+        - 文档与基建
+    validations:
+      required: true
+
+  - type: dropdown
+    id: env
+    attributes:
+      label: 运行环境
+      options:
+        - 实机上机测试
+        - SITL / Gazebo 仿真
+        - 桌面联调 / 硬件板级调试
+        - 编译与构建环境
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 分支 / Commit / 固件版本
+      placeholder: 例如：main @ a1b2c3d，Ubuntu 22.04 + ROS 2 Humble，PX4 v1.14
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 启动命令或接线方式
+        2. 执行的操作
+        3. 触发异常的时机
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 实际现象 vs 期望行为
+      placeholder: 贴出报错信息、现象描述，以及原本期望的结果
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / rosbag / 截图 / 视频（可选）
+      description: 贴出关键终端日志，或说明 rosbag / 排障记录所在路径
+    validations:
+      required: false
