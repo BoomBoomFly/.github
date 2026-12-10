@@ -20,6 +20,18 @@ body:
       required: true
 
   - type: dropdown
+    id: duration
+    attributes:
+      label: 预期修复周期
+      options:
+        - 1天（当日修复）
+        - 3天（短冲刺定位）
+        - 7天（疑难排查）
+      default: 0
+    validations:
+      required: true
+
+  - type: dropdown
     id: env
     attributes:
       label: 运行环境

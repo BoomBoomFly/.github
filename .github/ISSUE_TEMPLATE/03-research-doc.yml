@@ -1,5 +1,5 @@
 name: 调研 / 实验与知识沉淀
-description: 文献精读、方案选型、实验对比或 SOP 文档编写任务
+description: 文献精读、资料整理、方案选型、实验对比或 SOP 文档编写任务
 title: "[Research] "
 body:
   - type: dropdown
@@ -17,11 +17,23 @@ body:
     validations:
       required: true
 
+  - type: dropdown
+    id: duration
+    attributes:
+      label: 预期任务周期
+      options:
+        - 1天（当日整理/速览）
+        - 3天（短冲刺调研/实验）
+        - 7天（专题实验与沉淀）
+      default: 0
+    validations:
+      required: true
+
   - type: textarea
     id: topic
     attributes:
-      label: 调研 / 实验主题与核心问题
-      description: 希望回答什么问题，或者要对比哪些算法/硬件方案
+      label: 调研 / 整理主题与核心问题
+      description: 希望回答什么问题、整理哪些资料，或者要对比哪些算法/硬件方案
     validations:
       required: true
 
@@ -31,7 +43,7 @@ body:
       label: 预期产出与沉淀位置
       description: 结项时建议将结论归档至 BoomBoomFly_knowledgebase（如 20_调试 / 30_笔记 / 40_发布）
       placeholder: |
-        - [ ] 调研/实验结论总结
+        - [ ] 调研/整理结论总结
         - [ ] 归档至 BoomBoomFly_knowledgebase 对应目录并在此回链
     validations:
       required: true
